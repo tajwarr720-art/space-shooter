@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=ZigzagUFO
+comment1.params=multiplier
+comment1.target=void\ setHorizontalWaveMultiplier(double)
+comment2.params=
+comment2.target=void\ moveEnemy()
+comment3.params=
+comment3.target=ZigzagUFO()
+comment4.params=
+comment4.target=void\ drawUFO()
+numComments=5

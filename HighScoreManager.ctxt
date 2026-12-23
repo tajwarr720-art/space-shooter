@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=HighScoreManager
+comment1.params=
+comment1.target=int\ loadHighScore()
+comment2.params=score
+comment2.target=void\ saveHighScore(int)
+comment3.params=currentScore
+comment3.target=int\ updateHighScore(int)
+numComments=4

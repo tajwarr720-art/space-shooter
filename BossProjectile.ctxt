@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=BossProjectile
+comment1.params=directionX\ directionY\ size\ projectileSpeed
+comment1.target=BossProjectile(double,\ double,\ int,\ double)
+comment2.params=world
+comment2.target=void\ addedToWorld(greenfoot.World)
+comment3.params=size
+comment3.target=void\ drawProjectile(int)
+comment4.params=
+comment4.target=void\ act()
+numComments=5

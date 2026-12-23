@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=GameOver
+comment1.params=finalScore
+comment1.target=GameOver(int)
+comment2.params=finalScore\ finalWave
+comment2.target=GameOver(int,\ int)
+comment3.params=
+comment3.target=void\ drawGameOverScreen()
+comment4.params=image\ message\ x\ y\ fontSize\ color
+comment4.target=void\ drawCenteredText(greenfoot.GreenfootImage,\ java.lang.String,\ int,\ int,\ int,\ greenfoot.Color)
+comment5.params=image\ label\ x\ y\ width\ height
+comment5.target=void\ drawButton(greenfoot.GreenfootImage,\ java.lang.String,\ int,\ int,\ int,\ int)
+comment6.params=
+comment6.target=void\ act()
+numComments=7

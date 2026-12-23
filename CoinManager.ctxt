@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=CoinManager
+comment1.params=
+comment1.target=void\ loadCoins()
+comment2.params=amount
+comment2.target=void\ addCoins(int)
+comment3.params=amount
+comment3.target=void\ spendCoins(int)
+comment4.params=
+comment4.target=void\ saveCoins()
+comment5.params=
+comment5.target=int\ getRunCoins()
+comment6.params=
+comment6.target=int\ getTotalCoins()
+numComments=7

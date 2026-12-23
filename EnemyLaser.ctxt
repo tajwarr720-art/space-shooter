@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=EnemyLaser
+comment1.params=
+comment1.target=EnemyLaser()
+comment2.params=world
+comment2.target=void\ addedToWorld(greenfoot.World)
+comment3.params=
+comment3.target=void\ drawLaser()
+comment4.params=targetX\ targetY
+comment4.target=void\ aimAt(int,\ int)
+comment5.params=
+comment5.target=void\ act()
+numComments=6

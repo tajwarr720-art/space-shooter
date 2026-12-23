@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=HealthDisplay
+comment1.params=player
+comment1.target=HealthDisplay(Spaceship)
+comment2.params=
+comment2.target=void\ act()
+comment3.params=newScore
+comment3.target=void\ setScore(int)
+comment4.params=newCoins
+comment4.target=void\ setCoins(int)
+comment5.params=
+comment5.target=void\ updateDisplay()
+comment6.params=image\ x\ health
+comment6.target=void\ drawHeart(greenfoot.GreenfootImage,\ int,\ int)
+numComments=7
