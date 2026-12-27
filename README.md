@@ -1,27 +1,29 @@
 # Space Shooter
 
-A 2D arcade space shooter built in Java using Greenfoot. Fight through enemy waves, battle bosses, collect coins, and upgrade your weapons and spaceship to progress through the game.
+A 2D arcade space shooter built in Java using Greenfoot. Fight through score-based enemy waves, battle bosses, collect coins, and upgrade your weapons and spaceship. Created as a final project for Fundamentals of Programming II at Montclair State University.
+
+![Gameplay](screenshots/gameplay.png)
 
 ## Features
 
-- Multiple enemy waves and boss battles.
-- Upgrade shop with five different weapons.
-- Spaceship upgrades, including engine, fire rate, damage, armor, and shields.
-- Coin collection and persistent game progression.
-- Saved coins, upgrades, and high scores.
-- Background music and sound effects.
+- 8 enemy types, including 2 bosses, with score-based waves
+- Upgrade shop with five different weapons
+- Spaceship upgrades: engine, fire rate, damage, armor, and shields
+- Saved coins, upgrades, and high scores between sessions
+- Background music and sound effects
 
 ## Controls
 
-- **Move:** WASD or arrow keys
-- **Shoot:** Spacebar
+- Move: WASD or arrow keys
+- Shoot: Spacebar
 
 ## Programming Concepts
 
-- **Inheritance:** Reusing and extending functionality across Java classes.
-- **Polymorphism:** Using shared methods across different game objects.
-- **Event Handling:** Responding to player input and game events.
-- **Exception Handling:** Handling situations such as insufficient coins when purchasing upgrades.
+- **Inheritance:** Enemy and boss classes extend a shared Enemy class.
+- **Polymorphism:** Overridden methods give each enemy its own behavior.
+- **Event handling:** Responding to player input and game events.
+- **Exception handling:** A custom exception handles insufficient coins when buying upgrades.
+- **File I/O:** Coins, upgrades, and high scores are saved to files.
 
 ## Technologies Used
 
@@ -30,6 +32,7 @@ A 2D arcade space shooter built in Java using Greenfoot. Fight through enemy wav
 
 ## How to Run
 
-1. Download or clone this repository.
-2. Open `project.greenfoot` in Greenfoot.
-3. Click **Run** to start the game.
+1. Install Greenfoot (free) from greenfoot.org.
+2. Download or clone this repository.
+3. Open `project.greenfoot` in Greenfoot.
+4. Click Run to start the game.
