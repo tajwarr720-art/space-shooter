@@ -2,20 +2,28 @@
 
 A 2D arcade space shooter built in Java using Greenfoot. Fight through score-based enemy waves, battle bosses, collect coins, and upgrade your weapons and spaceship. Created as a final project for Fundamentals of Programming II at Montclair State University.
 
-![Gameplay](screenshots/gameplay.png)
+![Boss battle](boss-battle.png)
 
 ## Features
 
 - 8 enemy types, including 2 bosses, with score-based waves
-- Upgrade shop with five different weapons
-- Spaceship upgrades: engine, fire rate, damage, armor, and shields
+- The Hangar upgrade shop with five weapons: Standard Laser, Plasma Cannon, Dual Cannons, Triple Spread, and Rapid Pulse
+- Ship upgrades for engine, fire rate, damage, armor, and shields, plus selectable ship models
 - Saved coins, upgrades, and high scores between sessions
-- Background music and sound effects
+- Tutorial, pause menu, background music, and sound effects
 
 ## Controls
 
 - Move: WASD or arrow keys
 - Shoot: Spacebar
+
+## Screenshots
+
+### The Hangar (Upgrade Shop)
+![The Hangar upgrade shop](upgrade-shop.png)
+
+### Main Menu
+![Main menu](main-menu.png)
 
 ## Programming Concepts
 
